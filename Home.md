@@ -1,3 +1,6 @@
-Welcome to the Connor's Journal wiki!
+# Welcome to the Connor's Journal wiki!
 
-1. [Python](https://github.com/CS2613-FA2021/journal-entries-connorwilson9/wiki/Python)
+## [Python](https://github.com/CS2613-FA2021/journal-entries-connorwilson9/wiki/Python)
+## [JavaScript](https://github.com/CS2613-FA2021/journal-entries-connorwilson9/wiki/JavaScript)
+## [Racket](https://github.com/CS2613-FA2021/journal-entries-connorwilson9/wiki/Racket)
+## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-connorwilson9/wiki/Matlab-Octave)
