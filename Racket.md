@@ -1,0 +1,1 @@
+Here is where I write my Racket journal entry
