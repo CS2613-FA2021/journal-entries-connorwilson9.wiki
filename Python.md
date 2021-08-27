@@ -1,0 +1,1 @@
+Here is where I will write my journal entry for Python.
