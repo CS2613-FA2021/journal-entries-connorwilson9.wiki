@@ -20,7 +20,7 @@ Built-in Data Types available are: Binary, Boolean, Set, Mapping, Sequence, Nume
 While this is a positive attribute due to saving time when writing and the code is easily adaptable, data may need to be casted to other types more frequently than in other languages. Catching exceptions is extremely important. 
 
 Example of assigning variables:
-```javascript
+```python
 variableName = 3
 stringName = "Hello"
 ```
